@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Children Ministry Attendance</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Children Ministry Attendance</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+  <div class="header-content">
+    <img src="https://i.postimg.cc/Y0dyQtxr/logo.jpg" class="log" 
+    style="width: 90px;px;height: 90px;px;border: radius 80px;%;vertical-align:middle;margin-left:12px;">
+    <h1>🌈 Children's Ministry 🍉</h1>
+  </div>
+</header>
+
+<div class="container">
+
+<!-- LOGIN -->
+<div id="loginPage" class="card">
+  <h2>Login</h2>
+
+  <input id="username" placeholder="Full Name">
+
+  <select id="role">
+    <option value="teacher">Teacher</option>
+    <option value="parent">Parent</option>
+  </select>
+
+  <button onclick="login()">Login</button>
+
+  <hr>
+  <button onclick="showAdminLogin()">👑 Admin Login</button>
+
+  <hr>
+  <button onclick="showSignup()">Sign Up</button>
+</div>
+
+<!-- ADMIN LOGIN -->
+<div id="adminLoginPage" class="card hidden">
+  <h2>Admin Login</h2>
+
+  <input id="adminUser" placeholder="Full Name">
+
+  <button onclick="adminLogin()">Login</button>
+  <button onclick="showLogin()">Back</button>
+</div>
+
+<!-- SIGNUP -->
+<div id="signupPage" class="card hidden">
+  <h2>Sign Up</h2>
+
+  <input id="newName" placeholder="Full Name">
+  <input id="newContact" placeholder="Contact Number">
+
+  <select id="newRole">
+    <option value="teacher">Teacher</option>
+    <option value="parent">Parent</option>
+    <option value="admin">Admin</option>
+  </select>
+
+  <select id="teacherSection">
+    <option value="">Assign Section (Teacher only)</option>
+    <option>Beginner</option>
+    <option>Class 1</option>
+    <option>Class 2</option>
+  </select>
+
+  <button onclick="signup()">Create Account</button>
+  <button onclick="showLogin()">Back</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="hidden">
+
+<h2 id="welcome"></h2>
+<button class="logout-btn" onclick="logout()">Logout</button>
+
+<!-- SWITCH SECTION -->
+<div id="teacherSectionSwitch" class="card hidden">
+  <h3>Switch Section</h3>
+  <select id="switchSection">
+    <option>Beginner</option>
+    <option>Class 1</option>
+    <option>Class 2</option>
+  </select>
+  <button onclick="changeSection()">Update Section</button>
+</div>
+
+<div class="card">
+  <h3>Add Student</h3>
+
+  <input id="name" placeholder="Name">
+  <input id="age" placeholder="Age">
+
+  <select id="gender">
+    <option value="">Gender</option>
+    <option>Male</option>
+    <option>Female</option>
+  </select>
+
+  <select id="section">
+    <option>Beginner</option>
+    <option>Class 1</option>
+    <option>Class 2</option>
+  </select>
+
+  <input id="guardian" placeholder="Guardian (Parent Name)">
+  <input id="contact" placeholder="Guardian Contact">
+  <input id="allergies" placeholder="Allergies">
+
+  <input type="file" id="photo">
+
+  <button onclick="addStudent()">Add Student</button>
+</div>
+
+<input id="search" placeholder="Search..." onkeyup="renderStudents()">
+
+<div id="studentList"></div>
+
+<canvas id="chart"></canvas>
+
+<div id="adminPanel" class="card hidden">
+  <h3>Admin Requests</h3>
+  <div id="requestsList"></div>
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
